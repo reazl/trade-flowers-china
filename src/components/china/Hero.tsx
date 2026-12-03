@@ -1,4 +1,3 @@
-import hero from "@/assets/hero-composition.jpg.asset.json";
 import { ArrowRight } from "lucide-react";
 import { Container, Btn, Eyebrow } from "./ui";
 import { PurchaseStatus } from "./PurchaseStatus";
@@ -26,7 +25,7 @@ export function Hero() {
         <div className="relative min-w-0">
           {/* Generated illustrative composition, not a photo of a real SKU or shipment. */}
           <img
-            src={hero.url}
+            src="/assets/hero-composition.jpg"
             width={1280}
             height={960}
             alt="Иллюстративная композиция: алоказия, аглаонема, вариегатный фикус и литопсы"

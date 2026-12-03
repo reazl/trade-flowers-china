@@ -1,4 +1,3 @@
-import logo from "@/assets/trade-flowers-logo.jpg.asset.json";
 import { Container, Btn } from "./ui";
 import { useChina } from "./prototype-context";
 
@@ -15,7 +14,7 @@ export function Header() {
     <header className="sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur">
       <Container className="flex h-16 items-center justify-between gap-4">
         <a href="#top" className="shrink-0 rounded focus-visible:outline-2 focus-visible:outline-ring" aria-label="Trade Flowers — в начало">
-          <img src={logo.url} alt="Trade Flowers" width={1280} height={597} className="h-9 w-auto mix-blend-multiply sm:h-10" />
+          <img src="/assets/trade-flowers-logo.jpg" alt="Trade Flowers" width={1280} height={597} className="h-9 w-auto mix-blend-multiply sm:h-10" />
         </a>
         <nav aria-label="Разделы страницы" className="hidden md:block">
           <ul className="flex gap-8 text-[15px] font-medium text-muted-foreground">

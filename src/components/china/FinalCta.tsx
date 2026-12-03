@@ -1,5 +1,3 @@
-import forms from "@/assets/forms-02986.jpg.asset.json";
-import succulents from "@/assets/succulents-05369.jpg.asset.json";
 import { ArrowRight } from "lucide-react";
 import { Container, Btn } from "./ui";
 import { useChina } from "./prototype-context";
@@ -19,8 +17,8 @@ export function FinalCta() {
             </div>
           </div>
           <div className="hidden grid-cols-2 gap-2 p-2 md:grid" aria-hidden>
-            <img src={forms.url} width={319} height={347} alt="" loading="lazy" className="size-full rounded-lg object-cover object-[50%_35%]" />
-            <img src={succulents.url} width={234} height={239} alt="" loading="lazy" className="size-full rounded-lg object-cover" />
+            <img src="/assets/forms-02986.jpg" width={319} height={347} alt="" loading="lazy" className="size-full rounded-lg object-cover object-[50%_35%]" />
+            <img src="/assets/succulents-05369.jpg" width={234} height={239} alt="" loading="lazy" className="size-full rounded-lg object-cover" />
           </div>
         </div>
       </Container>

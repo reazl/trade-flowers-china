@@ -2,12 +2,18 @@
  * Prototype fixtures for the China direction. Replace with existing platform APIs on transfer.
  * All prices and dates are demo values, not live data.
  */
-import rare from "@/assets/rare-01245.jpg.asset.json";
-import foliage from "@/assets/foliage-01346.jpg.asset.json";
-import succulents from "@/assets/succulents-05369.jpg.asset.json";
-import flowering from "@/assets/flowering-01450.jpg.asset.json";
-import retail from "@/assets/retail-01452.jpg.asset.json";
-import forms from "@/assets/forms-02986.jpg.asset.json";
+/**
+ * Images are real files under public/assets, so the prototype keeps working
+ * outside the Lovable runtime. Point these at the platform's CDN on transfer.
+ */
+const IMG = {
+  rare: "/assets/rare-01245.jpg",
+  foliage: "/assets/foliage-01346.jpg",
+  succulents: "/assets/succulents-05369.jpg",
+  flowering: "/assets/flowering-01450.jpg",
+  retail: "/assets/retail-01452.jpg",
+  forms: "/assets/forms-02986.jpg",
+};
 
 export const SUPPLIER_ID = "cn:lihua";
 
@@ -24,17 +30,17 @@ export type Collection = {
 
 export const collections: Collection[] = [
   { slug: "rare-collectible", title: "Редкие и коллекционные растения", description: "Необычные сорта и выразительная вариегатная листва", coverSku: "01245", count: 54,
-    image: { src: rare.url, width: 380, height: 368, fit: "cover", position: "50% 45%" } },
+    image: { src: IMG.rare, width: 380, height: 368, fit: "cover", position: "50% 45%" } },
   { slug: "decorative-foliage", title: "Декоративно-лиственные растения", description: "Разнообразие формы, текстуры и окраски листьев", coverSku: "01346", count: 264,
-    image: { src: foliage.url, width: 309, height: 316, fit: "cover", position: "50% 30%" } },
+    image: { src: IMG.foliage, width: 309, height: 316, fit: "cover", position: "50% 30%" } },
   { slug: "cacti-succulents", title: "Кактусы и суккуленты", description: "Компактные растения и необычные фактуры", coverSku: "05369", count: 71,
-    image: { src: succulents.url, width: 234, height: 239, fit: "cover", position: "50% 40%" } },
+    image: { src: IMG.succulents, width: 234, height: 239, fit: "cover", position: "50% 40%" } },
   { slug: "flowering", title: "Цветущие растения", description: "Растения с декоративным цветением", coverSku: "01450", count: 74,
-    image: { src: flowering.url, width: 287, height: 309, fit: "contain" } },
+    image: { src: IMG.flowering, width: 287, height: 309, fit: "contain" } },
   { slug: "retail-classics", title: "Классика для розницы", description: "Знакомые позиции для повседневного ассортимента", coverSku: "01452", count: 107,
-    image: { src: retail.url, width: 275, height: 206, fit: "contain" } },
+    image: { src: IMG.retail, width: 275, height: 206, fit: "contain" } },
   { slug: "unusual-compositions", title: "Необычные формы и композиции", description: "Бонсай, силуэты и выразительные композиции", coverSku: "02986", count: 57,
-    image: { src: forms.url, width: 319, height: 347, fit: "cover", position: "50% 35%" } },
+    image: { src: IMG.forms, width: 319, height: 347, fit: "cover", position: "50% 35%" } },
 ];
 
 export type BatchItem = {
@@ -53,11 +59,11 @@ export const sampleBatch: { supplierId: string; minBoxes: number; items: BatchIt
   minBoxes: 3,
   items: [
     { sku: "01245", name: "Алоказия Фрайдек вариегатная", boxes: 1, plantsPerBox: 30, pricePerPlant: 450, meta: "Горшок 12 см · высота 25 см",
-      image: { src: rare.url, width: 380, height: 368, fit: "cover", position: "50% 45%" } },
+      image: { src: IMG.rare, width: 380, height: 368, fit: "cover", position: "50% 45%" } },
     { sku: "01346", name: "Аглаонема", boxes: 1, plantsPerBox: 50, pricePerPlant: 390, meta: "Горшок 9 см · высота 20 см",
-      image: { src: foliage.url, width: 309, height: 316, fit: "cover", position: "50% 30%" } },
+      image: { src: IMG.foliage, width: 309, height: 316, fit: "cover", position: "50% 30%" } },
     { sku: "01452", name: "Фикус Шривериана", boxes: 1, plantsPerBox: 42, pricePerPlant: 250, meta: "Горшок 9 см · высота 18 см",
-      image: { src: retail.url, width: 275, height: 206, fit: "contain" } },
+      image: { src: IMG.retail, width: 275, height: 206, fit: "contain" } },
   ],
 };
 
