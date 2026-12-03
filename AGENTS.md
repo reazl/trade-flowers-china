@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## China landing prototype
+- Page data lives in src/data (china-fixtures.ts, batch.ts, schedule.ts); components in src/components/china read it — why: fixtures get swapped for platform APIs on Cursor transfer.
+- Catalog/consult actions go through callbacks in prototype-context.tsx — why: transfer binds them to existing routes; /catalog-preview is a demo only.
+- Schedule state comes only from the fixture/prototype switch, never the device clock — why: preview must not change state by itself.
+- Unknown prices render "—", never 0 — why: brief forbids fake values.
+- No backend, Cloud or real lead submission in this project — why: standalone design prototype.
